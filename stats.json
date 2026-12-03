@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-01T21:36:52.921Z",
+  "updatedAt": "2026-12-03T02:45:13.494Z",
   "poolPoints": 24802102.79,
   "circulation": 38752990.28,
   "pctLocked": 64,
-  "rewardsDistributed": 14785.780821,
-  "distributions": 18,
+  "rewardsDistributed": 14873.778082,
+  "distributions": 19,
   "stakedTotal": 2513,
   "perTier": {
     "Flexible": 920,
