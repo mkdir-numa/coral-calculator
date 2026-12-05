@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-04T04:35:26.337Z",
+  "updatedAt": "2026-12-05T12:17:12.917Z",
   "poolPoints": 24802102.79,
-  "circulation": 38752990.28,
+  "circulation": 38768069.47,
   "pctLocked": 64,
   "rewardsDistributed": 14873.778082,
   "distributions": 19,
@@ -14,5 +14,5 @@
   "lockedInPool": 1395,
   "emissionPerDay": 26253,
   "holders": 147,
-  "coralsWithPoints": 2655
+  "coralsWithPoints": 2656
 }
