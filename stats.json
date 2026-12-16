@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-15T23:29:03.612Z",
+  "updatedAt": "2026-12-16T14:38:02.261Z",
   "poolPoints": 24808088.01,
-  "circulation": 38978099.13,
+  "circulation": 38987472.03,
   "pctLocked": 63.6,
   "rewardsDistributed": 14873.778082,
   "distributions": 19,
   "stakedTotal": 2514,
   "perTier": {
-    "Flexible": 920,
-    "ThreeMonths": 67,
+    "Flexible": 909,
+    "ThreeMonths": 78,
     "TwelveMonths": 1527
   },
   "lockedInPool": 1396,
-  "emissionPerDay": 26268,
+  "emissionPerDay": 26334,
   "holders": 148,
   "coralsWithPoints": 2701
 }
